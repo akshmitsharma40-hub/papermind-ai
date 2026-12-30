@@ -1,12 +1,14 @@
 /* Papermind AI service worker: keeps the app usable offline after the first full load. */
-const CACHE = 'papermind-shell-v1';
+const CACHE = 'papermind-shell-v2';
+const SCOPE = self.registration.scope;
+const at = (path) => new URL(path, SCOPE).href;
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
       .then((cache) =>
-        cache.addAll(['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png']),
+        cache.addAll([at(''), at('index.html'), at('manifest.webmanifest'), at('icon-192.png'), at('icon-512.png')]),
       )
       .catch(() => undefined),
   );
@@ -36,11 +38,11 @@ self.addEventListener('fetch', (event) => {
           const copy = response.clone();
           caches
             .open(CACHE)
-            .then((cache) => cache.put('/index.html', copy))
+            .then((cache) => cache.put(at('index.html'), copy))
             .catch(() => undefined);
           return response;
         })
-        .catch(() => caches.match('/index.html').then((cached) => cached || caches.match('/'))),
+        .catch(() => caches.match(at('index.html')).then((cached) => cached || caches.match(at('')))),
     );
     return;
   }

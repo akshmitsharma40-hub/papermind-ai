@@ -12,6 +12,8 @@ Papermind AI is a browser-based question paper predictor. It reads previous year
 
 The app runs fully in the browser. No backend, no account, and no API key are needed. Your files stay on your computer.
 
+**Live demo:** [https://akshmitsharma40-hub.github.io/papermind-ai/](https://akshmitsharma40-hub.github.io/papermind-ai/) — click **Try the sample** to try it without uploading anything.
+
 ## Features
 
 - **Read many file types:** upload PDF, DOCX, TXT, MD, CSV, TSV, XLSX, XLS, PNG, JPG, JPEG, or WEBP files. A ZIP file is unpacked into separate papers.

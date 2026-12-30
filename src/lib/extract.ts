@@ -128,9 +128,10 @@ function ocrLogger(onProgress?: (p: ExtractProgress) => void) {
 
 // OCR files are served from this site (public/tesseract), so scanning a paper
 // does not download engine or language files from a third-party CDN.
-const OCR_WORKER_PATH = '/tesseract/worker.min.js';
-const OCR_CORE_PATH = '/tesseract/core';
-const OCR_LANG_PATH = '/tesseract/lang';
+const SITE_BASE = import.meta.env.BASE_URL;
+const OCR_WORKER_PATH = `${SITE_BASE}tesseract/worker.min.js`;
+const OCR_CORE_PATH = `${SITE_BASE}tesseract/core`;
+const OCR_LANG_PATH = `${SITE_BASE}tesseract/lang`;
 
 async function createOcrWorker(onProgress?: (p: ExtractProgress) => void): Promise<OcrWorker> {
   const Tesseract = await loadTesseract();
