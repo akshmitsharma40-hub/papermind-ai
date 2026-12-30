@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local tool folders
+.freebuff/
+.cloud-attachments/
+
+# Local files and secrets
+.env
+.env.*
+*.local
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
