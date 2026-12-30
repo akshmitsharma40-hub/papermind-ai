@@ -1,5 +1,11 @@
 # Papermind AI
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![React 19](https://img.shields.io/badge/React-19-61DAFB.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6.svg?logo=typescript&logoColor=white)
+![Vite 8](https://img.shields.io/badge/Vite-8-646CFF.svg)
+![Node.js 20.19+](https://img.shields.io/badge/Node.js-20.19%2B-5FA04E.svg)
+
 ![Papermind AI demo dashboard](docs/papermind-demo.png)
 
 Papermind AI is a browser-based question paper predictor. It reads previous year question papers, finds the questions that repeat or rotate, and builds a predicted question paper from the real questions it found.
