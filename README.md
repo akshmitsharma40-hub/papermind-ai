@@ -1,5 +1,7 @@
 # Papermind AI
 
+![Papermind AI demo dashboard](docs/papermind-demo.png)
+
 Papermind AI is a browser-based question paper predictor. It reads previous year question papers, finds the questions that repeat or rotate, and builds a predicted question paper from the real questions it found.
 
 The app runs fully in the browser. No backend, no account, and no API key are needed. Your files stay on your computer.
